@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets
+data/
+*.csv
+*.csv.gz
+*.parquet
+*.zip
+
+# Local documents
+*.docx
+*.pdf
+~$*
+
+# Secrets and credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+*.pem
+*.key
+
+# macOS and IDE
+.DS_Store
+.Rhistory
+.vscode/
+.idea/
